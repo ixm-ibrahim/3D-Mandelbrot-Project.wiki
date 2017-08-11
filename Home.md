@@ -10,6 +10,6 @@ This project aims to create a viewer for the Mandelbulb, or 3D Mandelbrot Set, u
 
 ![Mandelbulb Eyes (Power 42)](https://raw.githubusercontent.com/Ibrahim9999/3D-Mandelbrot-Project/master/Images/Mandelbulb%20Eyes%20(Power%2042).PNG "Mandelbulb Eyes")
 
-![Mandelbulb Julia Set at (-0.7269, 0.1889, 0)](https://raw.githubusercontent/Ibrahim9999/3D-Mandelbrot-Project/master/Images/Mandelbulb%20Julia%20Set%20at%20(-0.7269,%200.1889,%200).PNG "Mandelbulb Julia Set at (-0.7269, 0.1889, 0)")
+![Mandelbulb Julia Set at (-0.7269, 0.1889, 0)](https://raw.githubusercontent.com/Ibrahim9999/3D-Mandelbrot-Project/master/Images/Mandelbulb%20Julia%20Set%20at%20(-0.7269%2C%200.1889%2C%200).PNG "Mandelbulb Julia Set at (-0.7269, 0.1889, 0)")
 
-![Mandelman](https://raw.githubusercontent/Ibrahim9999/3D-Mandelbrot-Project/master/Images/Mandelman%203.PNG "Mandelman")
+![Mandelman](https://raw.githubusercontent.com/Ibrahim9999/3D-Mandelbrot-Project/master/Images/Mandelman%203.PNG "Mandelman")
