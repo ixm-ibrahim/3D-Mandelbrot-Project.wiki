@@ -7,6 +7,6 @@ This project aims to create a viewer for the Mandelbulb, or 3D Mandelbrot Set, u
 = Images
 
 image::3D-Mandelbrot-Project/Images/Autumn Sunset of the Mandelbulb.PNG[Autumn Sunset of the Mandelbulb]
-image::3D-Mandelbrot-Project/Images/Mandelbulb Eyes \(Power 42\).PNG[Mandelbulb Eyes \(Power 42\)]
-image::3D-Mandelbrot-Project/Images/Mandelbulb Julia Set at \(-0.7269, 0.1889, 0\).PNG[Julia Set at \(-0.7269, 0.1889, 0\)]
+image::3D-Mandelbrot-Project/Images/Mandelbulb Eyes (Power 42).PNG[Mandelbulb Eyes (Power 42)]
+image::3D-Mandelbrot-Project/Images/Mandelbulb Julia Set at (-0.7269, 0.1889, 0).PNG[Julia Set at (-0.7269, 0.1889, 0)]
 image::3D-Mandelbrot-Project/Images/Mandelman 3.PNG[Mandelman]
