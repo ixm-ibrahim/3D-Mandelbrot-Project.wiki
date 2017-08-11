@@ -1,10 +1,10 @@
 Welcome to the 3D-Mandelbrot-Project wiki!
 
-=Algorithm
+=Algorithm=
 
 This project aims to create a viewer for the Mandelbulb, or 3D Mandelbrot Set, using a ray marching algorithm to test points in the camera's field of view. Each point is passed through an iterative algorithm to test if the point diverges before the loop reaches its max iterations. The viewer renders the set according to parameters that can be changed using the keyboard at runtime. Lighting is done by creating a shadow ray towards the point light. The intensity diminishes as the ray passes through the set, and slightly diminishes through empty space.
 
-=Images
+=Images=
 
 image::3D-Mandelbrot-Project/Images/Autumn Sunset of the Mandelbulb.PNG[Autumn Sunset of the Mandelbulb]
 image::3D-Mandelbrot-Project/Images/Mandelbulb Eyes (Power 42).PNG[Mandelbulb Eyes (Power 42)]
